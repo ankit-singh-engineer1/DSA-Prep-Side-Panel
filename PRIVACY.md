@@ -39,4 +39,4 @@ If this policy changes, the new version will be posted at this address with a ne
 
 ## Contact
 
-Ankit Singh, [your contact email]
+Ankit Singh, ankit.singh.engineer1@gmail.com
